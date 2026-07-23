@@ -85,9 +85,8 @@ Duración objetivo: **480 s (8 min)**. El vídeo publicado dura 6:53.
 | `scripts/` | Bash para el repo, `.mjs` (Node ESM) para Notion. |
 | `dist/` | Zips de skills. Regenerable, ignorado. |
 
-Ficheros de cada vídeo: `video.json` (control), `brief.md` (para qué existe),
-`script.md` (guion), `shotlist.md` (planos), `overlays.json` (contrato con la
-edición), `metadata.md` (publicación).
+Ficheros de cada vídeo: `video.json` (control), `brief.md`, `script.md`,
+`shotlist.md`, `overlays.json` (contrato con la edición), `metadata.md`.
 
 ## Convenciones
 
