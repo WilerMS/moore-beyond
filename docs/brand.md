@@ -3,6 +3,11 @@
 Fichero de conocimiento del Proyecto de Claude. Todo lo visual del canal sale
 de aquí: overlays de Remotion, miniaturas, cabeceras y CTA.
 
+> **Todo el texto en pantalla va en inglés.** Y toda cifra de dinero se muestra
+> en **euros y dólares**, sin excepción — el público es estadounidense. Los
+> componentes de Remotion que muestren dinero tienen que aceptar las dos
+> divisas de origen, no una traducida a mano.
+
 ## Tipografía
 
 **Plus Jakarta Sans** en todo.
