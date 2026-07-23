@@ -1,6 +1,6 @@
 # Moore Beyond — contexto del proyecto
 
-Canal de YouTube: <https://www.youtube.com/@MooreBeyond>
+<https://www.youtube.com/@MooreBeyond>
 
 **Eve** (Eve Janise Gamboa, 29) y **Will** (Wiler Mariñez, 28). Pareja casada,
 más de 10 años juntos, 2 casados. Eve es de Guatemala; Will, de República
