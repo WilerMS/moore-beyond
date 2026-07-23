@@ -54,9 +54,10 @@ se dice de memoria: sale de ahí o de `docs/research/`.**
 | Herramientas | Navegador y móvil, Notion, Proyecto de Claude | DaVinci Resolve, Remotion, terminal |
 | Git | **Nunca** | Sí |
 
-El guion se graba **entero a una sola toma**, los dos en el sofá. Por tanto el
-guion debe ser *hablable*, no leíble — y **no puede llenar cada segundo**: se
-interrumpen, y eso es lo mejor de los vídeos. Ver `docs/voz.md`.
+El guion se graba **entero a una sola toma y con teleprompter**, los dos en el
+sofá: se escribe palabra por palabra y `script.md` **es** el texto que se lee.
+Debe ser *hablable*, y **no puede llenar cada segundo**: se interrumpen, y eso
+es lo mejor de los vídeos. Ver `docs/voz.md`.
 
 Duración objetivo: **480 s (8 min)**. El vídeo publicado dura 6:53.
 

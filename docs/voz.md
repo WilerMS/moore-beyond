@@ -260,9 +260,46 @@ español, no de oír a Will tropezar. Falta que Will apunte las palabras
 concretas que se le atragantan de verdad. Se van añadiendo según aparezcan al
 grabar. -->
 
-<!-- PENDIENTE (4.10): ¿teleprompter o memorizado? Decide si el guion se escribe
-palabra por palabra o en viñetas con las frases clave clavadas. Es la decisión
-que más cambia el formato del fichero. -->
+## Se graba con teleprompter
+
+**Decidido.** El guion se escribe **palabra por palabra**, no en viñetas. Por
+eso el hablante va siempre entre corchetes al principio de línea: `[EVE]`,
+`[WILL]`.
+
+Consecuencias, y no son menores:
+
+**1. El fichero `script.md` ES el texto del teleprompter.** Todo lo que hay en
+él pasa por delante de los ojos mientras se graba. Nombres de bloque, notas de
+b-roll y acotaciones incluidos. Se escriben para que el ojo los salte: siempre
+en el mismo sitio y con la misma forma, nunca mezclados dentro de una frase
+hablada.
+
+**2. Las marcas nunca van dentro de una línea de diálogo.** Van en su **propia
+línea, justo debajo** de la frase a la que se refieren:
+
+```
+[WILL]: We currently pay 750 euros a month.
+{{dato: €750 / $810 · our rent}}
+```
+
+Si `{{dato: ...}}` estuviera en medio de la frase, aparecería en el
+teleprompter en mitad de lo que hay que leer. El `ancla` del overlay es
+**la línea de diálogo inmediatamente anterior a la marca**.
+
+**3. Las reglas de aire dejan de ser consejo y pasan a ser límite.** Al leer
+literal no se puede reformular sobre la marcha para coger aire. Si la frase es
+larga, se lee larga y se nota. Ver «Escribir para la boca de cada uno».
+
+**4. `[HUECO: ]` tiene que verse desde el sofá.** Es la señal de dejar de leer
+y hablar. Va en su propia línea y con una indicación de qué se espera, aunque
+el remate no esté escrito:
+
+```
+[HUECO: Eve mete una coña sobre lo que se gasta Will en la barbería]
+```
+
+**5. Se escribe con un 10-15 % de margen.** Sigue valiendo aunque haya
+teleprompter: al leerlo en alto se recorta.
 
 ## Material de origen
 

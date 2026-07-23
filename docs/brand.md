@@ -71,11 +71,13 @@ Sin esto los componentes de Remotion no se pueden tipar con constantes. -->
 Resuelto: en un gráfico de dinero, positivo es **Sage Green** y negativo es
 **Muted Terracotta**. Nada de verde-de-bolsa ni de rojo de alarma.
 
-<!-- CONFLICTO PENDIENTE DE CONFIRMAR: el bootstrap del repo fijaba dorado
-`#C8973A` y casi-negro `#1A1714`. El sistema Domestic Glass no los contiene.
-Lo más parecido es Warm Gold `#C7A86D` (más apagado y más claro) y el texto
-primario `#433B35` (marrón cálido, no negro). Se asume que Domestic Glass
-manda y que los dos hex del bootstrap quedan derogados — confirmar. -->
+> **Derogado.** El documento de bootstrap del repo fijaba un dorado `#C8973A` y
+> un casi-negro `#1A1714`. **Esos dos valores no son de la marca**: los
+> inventó Claude en la web al redactar el bootstrap, sin que nadie los pidiera.
+> No se usan. **Domestic Glass es la única fuente de verdad visual.**
+>
+> Nota para futuras sesiones: si un dato visual solo aparece en el documento de
+> bootstrap y no en este fichero, **desconfía y pregunta** antes de usarlo.
 
 ## Glassmorphism
 

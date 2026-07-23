@@ -1,22 +1,28 @@
 # <!-- PENDIENTE: título de trabajo en inglés -->
 
-> **Se graba entero a una sola toma.** Escrito para decirse, no para leerse.
+> **Se graba entero a una sola toma y con teleprompter.** Este fichero **es**
+> el texto del teleprompter: todo lo que hay aquí pasa por delante de los ojos
+> al grabar. Escrito para decirse, no para leerse.
 > Reglas completas en `docs/voz.md`.
 >
 > **Nombres de bloque y notas de b-roll en español. Todo el diálogo en inglés.**
 
-**Marcas inline** — son el contrato con la edición. Van dentro del diálogo o
-dentro de la nota de b-roll, en el punto exacto donde tienen que aparecer:
+**Marcas** — son el contrato con la edición. Van en **su propia línea, justo
+debajo** de la frase a la que se refieren. **Nunca dentro de una frase
+hablada**: en el teleprompter aparecerían en mitad de lo que hay que leer.
 
-- `{{dato: €25,000 · what we have saved so far}}`
-- `{{grafico: Madrid house prices 2016-2026}}`
+```
+[WILL]: We currently pay 750 euros a month.
+{{dato: €750 / $810 · our rent}}
+```
 
-De ahí sale `overlays.json`. La frase que contiene la marca es el `ancla` que
-sitúa el overlay en el timecode correcto.
+Solo hay dos marcas: `{{dato: ...}}` y `{{grafico: ...}}`. De ahí sale
+`overlays.json`, y el `ancla` es **la línea de diálogo inmediatamente
+anterior**. Los demás tipos de overlay los añade Will al montar el JSON.
 
-**Huecos de improvisación.** Marca con `[HUECO: ...]` los sitios donde uno de
-los dos entra a romper. No se escribe el chiste, se reserva el espacio. Ver
-`docs/voz.md`: lo mejor de los vídeos es lo que no está escrito.
+**Huecos de improvisación.** `[HUECO: ...]` en su propia línea marca dónde uno
+de los dos deja de leer y entra a romper. **Se escribe qué se espera, no el
+remate** — el remate no sobrevive al papel. Ver `docs/voz.md`.
 
 ---
 
@@ -61,13 +67,12 @@ let's talk about…»_
 
 ## BLOQUE 5: The moment of truth
 
-_La cifra total. Siempre en euros y en dólares._
+_La cifra total. Siempre en euros y en dólares. La dice Eve._
 
 [Visual/B-roll: ]
 
-[WILL]: {{dato: }}
-
-[EVE]:
+[EVE]: Alright, the moment of truth.
+{{dato: }}
 
 ## BLOQUE 6: Is it worth it?
 
@@ -102,7 +107,8 @@ nos contesten._
   partidas que se han dicho en cámara, no de otro sitio
 - ☐ Cada cifra propia tiene su **número del espectador** (ver `docs/voz.md`)
 - ☐ Nada de jerga española sin explicar en la frase siguiente
-- ☐ Leído en alto entero, cronometrado. Objetivo ~8 min
-- ☐ Ninguna frase deja a Will sin aire
+- ☐ Leído en alto entero, cronometrado. Objetivo ~8 min, escrito un 10-15 % largo
+- ☐ **Ninguna frase de Will pasa de ~18 palabras**, ni su turno de ~35
+- ☐ Ninguna marca `{{...}}` queda dentro de una frase hablada
 - ☐ Al menos un `[HUECO: ]` por vídeo
 - ☐ Los datos que no son nuestros tienen fuente en `docs/research/`
