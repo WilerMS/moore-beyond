@@ -1,0 +1,21 @@
+{
+  "video_id": "000",
+  "guion_hash": "",
+  "formato": {
+    "ancho": 3840,
+    "alto": 2160,
+    "fps": 30,
+    "codec": "prores4444",
+    "alfa": true
+  },
+  "overlays": [
+    {
+      "id": "000_01_dato",
+      "tipo": "dato",
+      "ancla": "",
+      "timecode": null,
+      "duracion_seg": 4,
+      "props": {}
+    }
+  ]
+}

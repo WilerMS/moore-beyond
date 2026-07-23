@@ -1,0 +1,23 @@
+# --- Regenerable: no se versiona ---
+/renders/
+/dist/*
+!/dist/.gitkeep
+node_modules/
+out/
+
+# --- Media pesada: vive fuera del repo (ver assets_dir en video.json) ---
+*.mov
+*.mp4
+*.braw
+*.wav
+*.psd
+
+# --- DaVinci Resolve ---
+/resolve/
+*.drp
+
+# --- Entorno ---
+.env
+
+# --- Sistema ---
+.DS_Store
