@@ -200,18 +200,69 @@ Cercano, concreto, honesto con los errores.
 <!-- PENDIENTE: expresiones en inglés que a Eve y a Will les suenan falsas y no
 quieren ver nunca en un guion (pregunta 4.9). -->
 
-## Grabación en inglés
+## Escribir para la boca de cada uno
+
+**Eve es bilingüe.** Español y inglés, los dos nativos. No tiene límite: se le
+pueden dar las frases largas, las cifras con decimales y los trabalenguas.
+
+**Will habla inglés como lo que es: un hispanohablante nativo que aprendió
+inglés y sigue aprendiéndolo.** Nivel B2+. Delante de la cámara, a una sola
+toma, a veces se le atraganta.
+
+### El acento no se corrige, se defiende
+
+**El acento de Will es parte de la marca, no un defecto a disimular.** Un
+dominicano negro explicando Europa a estadounidenses, en inglés con acento
+español, *es* la prueba de la premisa del canal. Un inglés americano neutro la
+debilitaría.
+
+Ojo a la distinción: **el acento se conserva, el error no.** La skill escribe
+inglés correcto y fácil de decir. No escribe inglés roto.
+
+### Reglas duras para las frases de Will
+
+**Aire.** Máximo ~18 palabras por frase. Si al leerla en alto te quedas sin
+aire, está mal. Turnos de Will: máximo ~35 palabras o 3 frases antes de que
+entre Eve.
+
+Evidencia: el bloque más largo del guion de coste de vida es de Will (los ~50
+palabras sobre DIGI y Movistar) y **se cayó entero al grabar**.
+
+**Una idea por frase.** Sin subordinadas encadenadas, sin incisos dentro de
+incisos.
+
+**Grupos consonánticos que cuestan a un hispanohablante.** No están prohibidos,
+pero si hay dos en la misma frase, se reparte o se reescribe:
+
+- **`s` + consonante al principio de palabra** — el clásico. La boca española
+  quiere meter una `e` delante: *spreadsheets, square, strategy, standard,
+  specific, special, statement*. Aparecen en vuestros propios guiones:
+  *«opening the spreadsheets»*, *«75-square-meter»*, *«our shopping strategy»*,
+  *«the standard prices»*.
+- **`th`** — *months, three, though, whether, worth*.
+- **Finales de tres consonantes** — *costs, months, budgets, facts*. `months`
+  es de las peores y sale mucho en un canal de gastos mensuales: se puede
+  decir `a month` en vez de `two months` casi siempre.
+- **Cadenas de sustantivos** — *quality-to-price ratio*. Se desmontan en dos
+  frases.
+
+**Cifras complicadas van a Eve.** Los decimales y los números largos son donde
+se tropieza en una toma única — en el vídeo publicado hay un *«43.60, 43.50,
+more or less»* que se queda en el montaje. Regla: Will dice cifras redondas;
+Eve dice las que llevan decimales; y si una cifra es exacta e importante, va en
+`{{dato:}}` en pantalla y la voz la redondea.
+
+**Cuando una frase sea imprescindible y difícil, se le da a Eve.** No se
+simplifica el contenido: se cambia de boca.
+
+<!-- PENDIENTE (4.11): la lista de arriba está deducida de la fonética del
+español, no de oír a Will tropezar. Falta que Will apunte las palabras
+concretas que se le atragantan de verdad. Se van añadiendo según aparezcan al
+grabar. -->
 
 <!-- PENDIENTE (4.10): ¿teleprompter o memorizado? Decide si el guion se escribe
 palabra por palabra o en viñetas con las frases clave clavadas. Es la decisión
 que más cambia el formato del fichero. -->
-
-<!-- PENDIENTE (4.11): Will tiene nivel B2+. Palabras y construcciones con las
-que tropieza al leer en alto, para que la skill se las evite y le pase a Eve
-las frases de más carga. Eve es bilingüe. -->
-
-<!-- PENDIENTE (4.12): el acento, ¿parte de la marca o guion hacia inglés lo más
-neutro posible? -->
 
 ## Material de origen
 
