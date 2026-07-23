@@ -8,6 +8,11 @@
     "codec": "prores4444",
     "alfa": true
   },
+  "movimiento": {
+    "entrada_ms": 700,
+    "salida_ms": 700,
+    "easing": "easeOutCubic"
+  },
   "overlays": [
     {
       "id": "000_01_dato",

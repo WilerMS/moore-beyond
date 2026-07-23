@@ -95,11 +95,18 @@ edición), `metadata.md` (publicación).
 - IDs de overlay: `NNN_OO_tipo`. Renders: `NNN_OO_tipo.mov`.
 - Commits atómicos, en español, sin firma de coautoría.
 
-## Marca
+## Marca — «Domestic Glass»
 
-Plus Jakarta Sans. Dorado `#C8973A`, casi-negro `#1A1714`, paleta neutra cálida.
-4K/30 fps salvo el CTA de YouTube (1080p). Overlays con canal alfa (ProRes
-4444). Detalle en `docs/brand.md`.
+Plus Jakarta Sans. **Paleta clara y cálida**, no oscura: fondo Warm White
+`#F7F4EF`, texto `#433B35`, y colores funcionales de finanzas (positivo Sage
+Green `#7A9B84`, gastos Muted Terracotta `#C98B7A`, objetivos Warm Gold
+`#C7A86D`). Glassmorphism sutil, movimiento de 600-900 ms con easing suave.
+Calma antes que espectáculo; **los overlays se integran en la escena, no se
+pegan encima**. 4K/30 fps salvo el CTA de YouTube (1080p). Canal alfa (ProRes
+4444).
+
+Sistema completo, catálogo de componentes y aviso técnico sobre el blur con
+alfa: `docs/brand.md`.
 
 ## Stack
 
