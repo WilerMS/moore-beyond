@@ -32,9 +32,7 @@ americano» (trae visitas) y «una pareja negra construyendo su familia y su cas
 en Europa» (trae comunidad). **La compra de la casa cose los dos** y es el foco
 declarado. Cuando hay que elegir, se publican los dos: primero el de visitas.
 
-**Toda cifra de dinero va en euros y en dólares.** Sin excepción.
-
-Detalle completo en `docs/audience.md`.
+**Toda cifra va en euros y en dólares.** Detalle en `docs/audience.md`.
 
 ## El proceso documentado
 
