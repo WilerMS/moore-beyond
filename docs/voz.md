@@ -14,24 +14,35 @@ toma**, los dos en plano medio en el sofá.
 
 ### Reparto de papeles
 
-Observado en el guion de la compra de casa:
+Hay dos patrones distintos según el tipo de vídeo, y los dos son buenos.
+
+**En el vídeo de desglose (coste de vida) — el patrón más fuerte:**
+
+> **Will dice lo que pagamos nosotros. Eve dice lo que pagarías tú.**
+
+- Will: *«we pay 750 euros a month»* → Eve: *«if we wanted this exact same
+  layout right in the heart of Madrid, we'd easily be paying between 1,100 and
+  1,400»*
+- Will: el coche, 120 € de gasolina → Eve: los abonos de transporte, que son la
+  alternativa a tener coche
+- Will: el seguro médico → Eve: el *self-care*
+
+**La regla del número del espectador es sobre todo de Eve.** Ella es el puente
+entre nuestro gasto y la vida del que mira.
+
+Además: **Eve abre el vídeo y Eve dice «Alright, the moment of truth»** y la
+cifra total. Will cierra.
+
+**En el vídeo narrativo (la compra de la casa) el reparto es otro:**
 
 - **Eve lleva lo emocional y el tiempo.** *«makes me feel like we are running
   out of time»*, *«I can't help but feel like we're running late to our
-  goals»*, *«It felt like the perfect place»*. Es la que se permite la
-  vulnerabilidad y la que lanza la pregunta al público.
+  goals»*.
 - **Will lleva el mecanismo y la mala noticia.** Los precios, el «no» del
-  banco, la vuelta a la oficina, los tres años sin ingresos. Y el chiste a su
-  propia costa: *«Thankfully they told me before we bought a house 3 hours away
-  from Madrid»*.
+  banco, la vuelta a la oficina. Y el chiste a su propia costa.
 
-No es una división dinero/emoción — las cifras las dicen los dos. Es
-**quien empuja / quien frena**.
-
-<!-- PENDIENTE: atribución en las transcripciones. Tactiq marca cambio de turno
-con `>>` pero no dice quién habla. Sin esto, el reparto de arriba está inferido
-del guion escrito, no medido en vídeo. Hace falta saber al menos: quién abre el
-vídeo y quién dice «the moment of truth». -->
+No es una división dinero/emoción — las cifras las dicen los dos. En el vídeo
+narrativo es **quien empuja / quien frena**.
 
 ## Escrito frente a hablado
 
@@ -52,6 +63,38 @@ quita justo lo que os hace ver.
 
 Los falsos arranques (*«We had We had Netflix»*, *«with them for for a
 while»*) son voz, no errores. No se limpian.
+
+### El remate no se escribe
+
+Comparando el guion del vídeo de coste de vida con lo que salió grabado:
+
+| Guion | Grabado |
+|---|---|
+| [WILL]: *Moving on to everyone's favorite topic…* [mirar a Eve] | igual |
+| [EVE]: *Skincare?* | *«coffee?»* |
+| [WILL]: *Nooo — food.* | *«food.»* |
+
+**El chiste estaba escrito y lo cambiaron en el sofá.** Es la mejor prueba de
+que el remate no sobrevive al papel.
+
+**Regla: se escribe el montaje, no el remate.** El guion pone la primera línea
+y marca `[HUECO: ]`. Quien contesta, contesta lo que se le ocurra ese día.
+
+### El guion se escribe un 10-15 % largo
+
+El guion entregado es claramente más largo que lo grabado: al decirlo se cae
+detalle (las dos habitaciones y dos baños, la comparativa Movistar/Jazztel, la
+lista de cercanías y metro ligero). Eso está bien — se recorta en el sofá, no
+en el papel. Se escribe con margen.
+
+### Lo que sí hay que defender al recortar
+
+En el guion: *«Will's trips to the barber to keep the fade fresh»*.
+En el vídeo: *«visit to the barber shop»*.
+
+Se cayó justo la línea más nuestra. Para un canal que le habla a público
+afroamericano, **eso es identidad, no adorno**. Cuando se recorte en el sofá,
+lo específico se defiende y lo genérico se tira.
 
 ## Firmas de estilo
 
@@ -111,19 +154,21 @@ hear this»*).
 
 ## Fórmulas fijas
 
-**Público:** `you` a secas en el vídeo publicado. `you guys` aparece en el guion
-sin grabar.
-<!-- PENDIENTE: ¿cuál es el canónico, `you` o `you guys`? Nunca `y'all`. -->
+**Público:** `you` a secas dentro del vídeo. `guys` solo como vocativo en la
+despedida. **Nunca `y'all`.**
 
-**Cierre publicado:** *«Thanks for hanging out with us. We'll see you in the
-next one.»*
-**Cierre del guion sin grabar:** *«See you guys in the next one! Bye!»*
-<!-- PENDIENTE: elegir uno y no cambiarlo más. -->
+**Cierre canónico**, tal y como está escrito en el guion:
+
+> *«Thanks for hanging out with us, guys. We'll see you in the next one!»*
+
+Al grabarlo se cayó el `guys`. Se escribe con `guys`; si al decirlo se cae, no
+pasa nada.
 
 ## Duración
 
 El vídeo publicado dura **6:53**. Objetivo fijado en **480 s (8 min)**, no los
-12 que se supusieron al arrancar el repo.
+12 que se supusieron al arrancar el repo. El guion se escribe algo por encima
+porque se recorta al decirlo.
 
 ## Reglas de escritura
 

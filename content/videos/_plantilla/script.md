@@ -95,6 +95,11 @@ nos contesten._
 ## Checklist antes de dar el guion por bueno
 
 - ☐ Todas las cifras en **euros y dólares**
+- ☐ **Cada `{{dato:}}` dice exactamente la misma cifra que la voz.** Nunca se
+  escribe un rótulo aparte del diálogo: se desincronizan. Ver
+  `docs/research/verificaciones-pendientes.md`
+- ☐ **El total suma.** Si el vídeo da una cifra final, sale de sumar las
+  partidas que se han dicho en cámara, no de otro sitio
 - ☐ Cada cifra propia tiene su **número del espectador** (ver `docs/voz.md`)
 - ☐ Nada de jerga española sin explicar en la frase siguiente
 - ☐ Leído en alto entero, cronometrado. Objetivo ~8 min
