@@ -140,10 +140,9 @@ edición lo resuelve.
 
 ## Fases
 
-- **A — Andamiaje.** Hecha.
-- **B — Skills** (`validar-idea`, `investigar-tema`, `escribir-guion`).
-- **C — Puente con Notion** (`pull-video.mjs`, `push-estado.mjs`, `pull-todos.mjs`).
-- **D — Edición.** No empezar hasta 4-5 vídeos publicados.
+**A** Andamiaje (hecha) · **B** Skills (`validar-idea`, `investigar-tema`,
+`escribir-guion`) · **C** Puente con Notion · **D** Edición, no antes de 4-5
+vídeos publicados.
 
 ## Fuera de alcance — a mano en claude.ai
 
